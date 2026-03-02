@@ -1,0 +1,6 @@
+# Oracle → PostgreSQL Aurora Migration Validation Framework
+cx_Oracle>=8.3
+psycopg2-binary>=2.9
+pytest>=7.4
+allure-pytest>=2.13
+python-dotenv>=1.0
